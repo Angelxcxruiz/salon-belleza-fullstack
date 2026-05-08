@@ -1,0 +1,20 @@
+server:
+  port: ${SERVER_PORT:8083}
+
+spring:
+  application:
+    name: products-service
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/salon_products}
+    username: ${SPRING_DATASOURCE_USERNAME:salon}
+    password: ${SPRING_DATASOURCE_PASSWORD:salon123}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+    open-in-view: false
+
+jwt:
+  secret: ${JWT_SECRET:salon-beauty-super-secret-key-change-in-production}
